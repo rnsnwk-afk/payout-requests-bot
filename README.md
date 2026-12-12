@@ -1,6 +1,18 @@
-# Бот заявок на выплату
+<div align="center">
+
+# Payout Requests
+
+**Заявки на выплату: сумма и видео от исполнителя, решение админа в один клик**
 
 [![tests](https://github.com/rnsnwk-afk/payout-requests-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/payout-requests-bot/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![aiogram 3](https://img.shields.io/badge/aiogram%203-2CA5E0?logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Python, aiogram 3, SQLite. Воркер отправляет сумму и видео в личке. Администратор принимает или отклоняет заявку в админском чате. Принятая заявка публикуется одним видео с подписью в группе профитов. Кнопка «Принять» подтверждает заявку; перевод денег бот не выполняет.
 
