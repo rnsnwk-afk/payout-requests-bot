@@ -1,5 +1,7 @@
 # Бот заявок на выплату
 
+[![tests](https://github.com/rnsnwk-afk/payout-requests-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/payout-requests-bot/actions/workflows/tests.yml)
+
 Python, aiogram 3, SQLite. Воркер отправляет сумму и видео в личке. Администратор принимает или отклоняет заявку в админском чате. Принятая заявка публикуется одним видео с подписью в группе профитов. Кнопка «Принять» подтверждает заявку; перевод денег бот не выполняет.
 
 ## Установка в Ubuntu через Termux
